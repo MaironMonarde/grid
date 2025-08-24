@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0px;
+    color: #393e46;
+}
+.contenedorGrid{
+    display: grid;
+    grid-template-columns: 10em 1fr;
+    grid-template-rows: 4em 1fr 4em;
+    height: 100vh;
+    grid-template-areas: 
+    "header header"
+    "nav main"
+    "footer footer"
+    ;
+}
+.header {
+    text-align: center;
+    grid-area: header;
+    background-color: #6b931d;
+    color: white;
+    line-height: 4rem;
+}
+.tituloHeader{
+    font-size: 2rem;
+}
+
+
+.contenedorCategorias{
+    grid-area: nav;
+    background-color: #e7e7e7;
+    min-height: calc(100vh - 10rem);
+    padding: 0 1.5rem;
+}
+.categorias{
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    line-height: 1.5rem;
+}
+.categoria{
+    list-style: none;
+    margin: 0px;
+}
+.stock{
+    color: #999;
+}
+
+
+.main{
+    grid-area: main;
+    background-color: #e7e7e7;
+    padding: 1rem;
+}
+.contenedorArticulos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+.articulo{
+    display: flex;
+    background-color: white;
+    min-width: 100px;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+}
+.imagenCard{
+    margin: 0.5rem;
+    max-width: 100%;
+    flex-grow: 1;
+}
+h5{
+    font-size: 1.5em;
+    padding: 0px;
+    margin: 0px;
+}
+.boton{
+    background-color: #6b931d;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0;
+    text-align: center;
+}
+h2{
+    font-size: 1.2rem;
+}
+
+
+.footer{
+    color: white;
+    display: flex;
+    font-size: 0.8rem;
+    grid-area: footer;
+    line-height: 4em;
+    text-align: center;
+    background-color: #6b931d;
+    align-items: center;
+    justify-content: center;
+}
